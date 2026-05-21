@@ -1,0 +1,39 @@
+.login{
+    width:350px;
+    height:370px;
+    box-shadow: 0px 0px 10px blue;
+    border:none;
+    border-radius: 5px;
+    margin:80px auto;
+    text-align: center;
+}
+.login h1{
+    color:blue;
+    margin-top: 10px;
+}
+.login input{
+    margin-top: 30px;
+    width:80%;
+    padding:13px;
+    border-radius:5px;
+    background-color: lightgray;
+    border:2px solid white;
+    transition:0.3s;
+    
+}
+.login input:focus{
+    outline: none;
+    border:2px solid rgb(0, 162, 255);
+}
+.login button{
+    padding:13px 140px;
+    background-color: rgb(0, 153, 255);
+    color:white;
+    margin-top:40px;
+    border:none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.login button:hover{
+    background-color: rgb(0, 119, 255);
+}

@@ -1,0 +1,43 @@
+.product_details{
+    width:80%;
+    height:450px;
+    box-shadow: 0px 0px 10px black;
+    display:grid;
+    grid-template-columns: 40% 60%;
+    margin:40px auto;
+    padding:20px;
+}
+
+.content_section{
+    
+    padding:30px;
+}
+.two_column{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    margin:10px;
+    padding: 20px;
+}
+.content_section dt{
+    font-size: 20px;
+    font-weight: bold;
+    font-family: sans-serif;
+    color: green;
+}
+.content_section dd{
+    margin: 10px 0px 0px 20px;
+    font-family: sans-serif;
+}
+#description{
+    margin-left: 30px;
+}
+.two_column button{
+    padding:10px 40px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+.two_column button:hover{
+    background-color: darkgreen;
+}

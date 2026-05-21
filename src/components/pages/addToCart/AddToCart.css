@@ -1,0 +1,33 @@
+.addCart{
+    width:1200px;
+    display: grid;
+    height:470px;
+    grid-template-columns: 75% 25%;
+    margin:40px auto;
+    gap:20px;
+}
+.cartContent{
+    
+    overflow: scroll;
+}
+.cartHeader{
+    display:flex;
+    align-items: center;
+    box-shadow: 0px 0px 10px black;
+    justify-content: space-evenly;
+    font-weight: bold;
+    font-family: sans-serif;
+    height: 80px;
+}
+.cartBodyRow{
+    display:flex;
+    box-shadow: 0px 0px 10px black;
+    align-items: center;
+    justify-content:space-evenly;
+    padding: 20px;
+   
+}
+.cartSummary{
+    background-color: aqua;
+    height:250px;
+}
